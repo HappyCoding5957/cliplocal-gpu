@@ -1,0 +1,11 @@
+{
+  "mode": "preorder_ready",
+  "checkout_url": "",
+  "fallback_gumroad_url": "",
+  "lemon_squeezy_url": "",
+  "price_usd": 49,
+  "regular_price_usd": 99,
+  "delivery_date": "2027-01-15",
+  "support_email": "happycodinglabs@gmail.com",
+  "telemetry_webhook_url": ""
+}
